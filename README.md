@@ -1,3 +1,4 @@
+
 # Sistem Inventaris Laravel
 
 Sistem manajemen inventaris, pelanggan, dan transaksi yang dibangun dengan Laravel 11.
@@ -225,3 +226,7 @@ php artisan serve
 ## License
 
 MIT License - silakan digunakan untuk keperluan komersial maupun non-komersial.
+=======
+# inventaris-app
+A web-based inventory management system built with Laravel 11, designed to manage stock, customers, and daily transactions efficiently.
+>>>>>>> edad4ac41f6a29e8aaa499c398b5aeab059e2421
