@@ -10,10 +10,6 @@ Dirancang untuk membantu pengelolaan stok barang, pelanggan, serta transaksi pen
 
 ---
 
-## 🌐 Demo Langsung
-
-Kamu bisa mencoba aplikasi ini langsung melalui tautan berikut:
----
 
 👉 **[Live Demo – Inventaris App](https://RizaAlraihany.github.io/inventaris-app)**
 
