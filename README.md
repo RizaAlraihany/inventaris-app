@@ -11,8 +11,6 @@ Dirancang untuk membantu pengelolaan stok barang, pelanggan, serta transaksi pen
 ---
 
 
-👉 **[Live Demo – Inventaris App](https://RizaAlraihany.github.io/inventaris-app)**
-
 ## ✨ Fitur Utama
 
 ### 🗃️ 1. Manajemen Inventaris
